@@ -1,0 +1,55 @@
+<!doctype html><html lang="id"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Misi Menemukan Substitusi</title>
+<style>
+body{margin:0;font-family:Arial;background:#eef8ff;color:#17324d}.wrap{max-width:850px;margin:auto;padding:25px}.card{background:white;border-radius:22px;padding:28px;box-shadow:0 8px 25px #0001}h1,h2{color:#1769aa}.eq{text-align:center;font-size:25px;font-weight:bold;background:#eef7ff;padding:14px;border-radius:14px;margin:10px}.q{font-size:21px;font-weight:bold;line-height:1.55}.options{display:grid;gap:12px}.opt{padding:16px;border:2px solid #ccd9e3;border-radius:14px;background:white;text-align:left;font-size:17px;cursor:pointer}.correct{background:#e8f8ee!important;border-color:#2e9d63!important}.wrong{background:#fff0f0!important;border-color:#d95353!important}.fb{display:none;padding:14px;margin-top:15px;border-radius:12px;font-weight:bold}.show{display:block}.good{background:#e8f8ee;color:#17653d}.bad{background:#fff0f0;color:#a52f2f}.nav{display:flex;justify-content:space-between;margin-top:22px}.nav button,.restart{padding:12px 19px;border:0;border-radius:12px;background:#1769aa;color:white;cursor:pointer}.back{background:#e6eef5!important;color:#17324d!important}.hidden{display:none}.ai{background:#f2efff;border-left:6px solid #7657c7;padding:16px;border-radius:12px}.final{text-align:center}.final p{font-size:22px;line-height:1.6;color:#17653d;font-weight:bold}
+</style></head><body><div class="wrap"><div class="card">
+<h1>🧩 Misi Menemukan Substitusi</h1>
+<p>Ikuti pertanyaan secara bertahap untuk menemukan sendiri <b>pengertian, pola, dan langkah metode substitusi</b>.</p>
+
+<section id="p1"><h2>🎬 Stimulation — Kenalan dengan Misi</h2>
+<p class="q">Kamu sudah mengetahui bahwa solusi SPLDV harus memenuhi kedua persamaan. Perhatikan:</p>
+<div class="eq">2x + y = 8</div><div class="eq">3x + y = 10</div>
+<p class="q">Jika kita ingin mencari nilai x dan y, apakah kita harus selalu mencari keduanya secara bersamaan?</p>
+<div class="options"><button class="opt" onclick="a(1,this,1)">A. Tidak, kita dapat mencari salah satu variabel terlebih dahulu.</button><button class="opt" onclick="a(1,this,0)">B. Ya, x dan y harus selalu dicari bersamaan.</button></div>
+<div id="f1" class="fb"></div><div class="nav"><span></span><button onclick="go(2)">Lanjut ➡</button></div></section>
+
+<section id="p2" class="hidden"><h2>🔍 Pertanyaan 2 — Buat y Lebih Mudah</h2><div class="eq">2x + y = 8</div><p class="q">Bagaimana kita dapat membuat y berdiri sendiri?</p>
+<div class="options"><button class="opt" onclick="a(2,this,0)">A. y = 8 + 2x</button><button class="opt" onclick="a(2,this,1)">B. y = 8 − 2x</button><button class="opt" onclick="a(2,this,0)">C. y = 2x − 8</button><button class="opt" onclick="a(2,this,0)">D. y = 8x − 2</button></div>
+<div id="f2" class="fb"></div><div class="nav"><button class="back" onclick="go(1)">⬅ Kembali</button><button onclick="go(3)">Lanjut ➡</button></div></section>
+
+<section id="p3" class="hidden"><h2>🎯 Pertanyaan 3 — Kita Sudah Tahu Bentuk y</h2><div class="eq">y = 8 − 2x</div><div class="eq">3x + y = 10</div><p class="q">Pada persamaan kedua terdapat y. Apa yang dapat kita lakukan?</p>
+<div class="options"><button class="opt" onclick="a(3,this,0)">A. Menghapus y begitu saja</button><button class="opt" onclick="a(3,this,1)">B. Mengganti y dengan 8 − 2x</button><button class="opt" onclick="a(3,this,0)">C. Mengganti x dengan y</button><button class="opt" onclick="a(3,this,0)">D. Menghapus persamaan</button></div>
+<div id="f3" class="fb"></div><div class="nav"><button class="back" onclick="go(2)">⬅ Kembali</button><button onclick="go(4)">Lanjut ➡</button></div></section>
+
+<section id="p4" class="hidden"><h2>🧩 Pertanyaan 4 — Apa Hasil Penggantian?</h2><div class="eq">3x + y = 10</div><div class="eq">y = 8 − 2x</div><p class="q">Jika y diganti dengan 8 − 2x, persamaannya menjadi ...</p>
+<div class="options"><button class="opt" onclick="a(4,this,0)">A. 3x + y = 10</button><button class="opt" onclick="a(4,this,1)">B. 3x + (8 − 2x) = 10</button><button class="opt" onclick="a(4,this,0)">C. 3(8 − 2x) + y = 10</button><button class="opt" onclick="a(4,this,0)">D. 3x + 8 − y = 10</button></div>
+<div id="f4" class="fb"></div><div class="nav"><button class="back" onclick="go(3)">⬅ Kembali</button><button onclick="go(5)">Lanjut ➡</button></div></section>
+
+<section id="p5" class="hidden"><h2>💡 Pertanyaan 5 — Mengapa Boleh Diganti?</h2><div class="eq">y = 8 − 2x</div><p class="q">Mengapa y boleh diganti dengan 8 − 2x?</p>
+<div class="options"><button class="opt" onclick="a(5,this,0)">A. Karena semua variabel boleh diganti sembarangan</button><button class="opt" onclick="a(5,this,1)">B. Karena y dan 8 − 2x memiliki nilai yang sama</button><button class="opt" onclick="a(5,this,0)">C. Karena y tidak diperlukan</button><button class="opt" onclick="a(5,this,0)">D. Karena x dan y selalu sama</button></div>
+<div id="f5" class="fb"></div><div class="nav"><button class="back" onclick="go(4)">⬅ Kembali</button><button onclick="go(6)">Lanjut ➡</button></div></section>
+
+<section id="p6" class="hidden"><h2>🤖 AI Challenge — Apa yang Sebenarnya Kita Lakukan?</h2><div class="ai"><b>🤖 AI:</b><p>“Aku tahu bahwa <b>y = 8 − 2x</b>. Ketika menemukan y pada persamaan lain, aku menggantinya dengan <b>8 − 2x</b>.”</p><p>Menurutmu, apa kegiatan utamanya?</p></div>
+<div class="options"><button class="opt" onclick="a(6,this,0)">A. Menghilangkan salah satu variabel</button><button class="opt" onclick="a(6,this,1)">B. Mengganti variabel dengan bentuk yang nilainya sama</button><button class="opt" onclick="a(6,this,0)">C. Menggambar garis</button><button class="opt" onclick="a(6,this,0)">D. Menjumlahkan dua persamaan</button></div>
+<div id="f6" class="fb"></div><div class="nav"><button class="back" onclick="go(5)">⬅ Kembali</button><button onclick="go(7)">Lanjut ➡</button></div></section>
+
+<section id="p7" class="hidden"><h2>🔎 Pertanyaan 7 — Temukan Nama Metodenya</h2><p class="q">Cara menyelesaikan SPLDV dengan <b>mengganti suatu variabel dengan bentuk lain yang nilainya sama</b> disebut metode ...</p>
+<div class="options"><button class="opt" onclick="a(7,this,1)">A. Substitusi</button><button class="opt" onclick="a(7,this,0)">B. Eliminasi</button><button class="opt" onclick="a(7,this,0)">C. Grafik</button><button class="opt" onclick="a(7,this,0)">D. Tabel</button></div>
+<div id="f7" class="fb"></div><div class="nav"><button class="back" onclick="go(6)">⬅ Kembali</button><button onclick="go(8)">Lanjut ➡</button></div></section>
+
+<section id="p8" class="hidden"><h2>📌 Pattern Analysis — Apa Polanya?</h2><p class="q">Manakah urutan yang menunjukkan pola metode substitusi?</p>
+<div class="options"><button class="opt" onclick="a(8,this,1)">A. Nyatakan satu variabel → ganti pada persamaan lain → cari satu variabel → cari variabel lainnya → periksa</button><button class="opt" onclick="a(8,this,0)">B. Samakan koefisien → kurangkan persamaan → cari x → cari y</button><button class="opt" onclick="a(8,this,0)">C. Buat tabel → gambar garis → cari titik potong</button></div>
+<div id="f8" class="fb"></div><div class="nav"><button class="back" onclick="go(7)">⬅ Kembali</button><button onclick="go(9)">Lanjut ➡</button></div></section>
+
+<section id="p9" class="hidden"><h2>🎯 Generalization — Langkah Substitusi</h2><p class="q">Urutan langkah yang paling tepat adalah ...</p>
+<div class="options"><button class="opt" onclick="a(9,this,1)">A. Nyatakan salah satu variabel → substitusi → cari variabel pertama → cari variabel kedua → periksa</button><button class="opt" onclick="a(9,this,0)">B. Gambar grafik → cari titik potong → periksa</button><button class="opt" onclick="a(9,this,0)">C. Samakan koefisien → kurangkan → cari x → cari y</button></div>
+<div id="f9" class="fb"></div><div class="nav"><button class="back" onclick="go(8)">⬅ Kembali</button><button onclick="go(10)">Temuan ➡</button></div></section>
+
+<section id="p10" class="hidden final"><h2>🎉 Misi Berhasil!</h2><p>Metode substitusi adalah cara menyelesaikan SPLDV dengan <b>menyatakan salah satu variabel dalam bentuk variabel lain, kemudian menggantikan variabel tersebut pada persamaan lainnya</b> untuk memperoleh nilai variabel.</p><p>🔎 Pola: Nyatakan variabel → Ganti/Substitusi → Cari variabel pertama → Cari variabel kedua → Periksa.</p><button class="restart" onclick="location.reload()">🔄 Ulangi Misi</button></section>
+
+</div></div>
+<script>
+const G=["","🎉 Benar! Kita dapat mencari salah satu variabel terlebih dahulu.","✅ Tepat! Dari 2x + y = 8 diperoleh y = 8 − 2x.","🎯 Benar! Karena y = 8 − 2x, kita dapat mengganti y dengan bentuk tersebut.","✅ Tepat! y digantikan oleh 8 − 2x.","🎉 Benar! y dan 8 − 2x memiliki nilai yang sama.","💡 Tepat! Intinya adalah mengganti suatu variabel dengan bentuk yang nilainya sama.","🎉 Benar! Cara ini disebut metode substitusi.","🎯 Tepat! Itu pola utama metode substitusi.","🎉 Benar! Urutan tersebut merupakan langkah metode substitusi."];
+const B=["","💡 Kita dapat mencari satu variabel terlebih dahulu agar masalah lebih sederhana.","💡 Coba pindahkan 2x ke ruas kanan.","💡 Jika y = 8 − 2x, bentuk tersebut dapat menggantikan y.","💡 Cari bagian y lalu ganti dengan bentuk yang nilainya sama.","💡 Perhatikan hubungan y = 8 − 2x.","💡 Fokus pada kegiatan ketika y diganti dengan 8 − 2x.","💡 Nama metode ini berkaitan dengan kegiatan mengganti suatu variabel.","💡 Bandingkan dengan kegiatan tadi: nyatakan variabel, ganti, lalu cari nilai.","💡 Perhatikan urutan kegiatan metode substitusi."];
+function go(n){for(let i=1;i<=10;i++)document.getElementById("p"+i).classList.add("hidden");document.getElementById("p"+n).classList.remove("hidden");scrollTo({top:0,behavior:"smooth"});}
+function a(q,b,c){document.querySelectorAll("#p"+q+" .opt").forEach(x=>x.classList.remove("correct","wrong"));b.classList.add(c?"correct":"wrong");let f=document.getElementById("f"+q);f.className="fb show "+(c?"good":"bad");f.textContent=c?G[q]:B[q];}
+</script></body></html>
